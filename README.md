@@ -1,36 +1,115 @@
-<h1 align="center">Hi 👋, I'm Makbel Alemayehu</h1>
-<h3 align="center">I'm a former Computer Science Student [Now Graduate] and Frontend Developer passionate about building modern, user-friendly, and impactful web applications. I thrive on collaborating with others to create impactful solutions with a solid foundation in frontend development and a growing understanding of backend technologies.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=makalemnega&label=Profile%20views&color=0e75b6&style=flat" alt="makalemnega" /> </p>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · makalemnega</sub></p>
+<h1>Makbel Alemayehu</h1>
+<h2>Web and Software Developer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=makalemnega" alt="makalemnega" /></a> </p>
+<p><a href="https://github.com/makalemnega">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/MakAlemNega">X</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/127393984?u=cda6cb76a0f75bf38939dad96531f9dc83c45dc8&amp;v=4" width="180" alt="Makbel Alemayehu GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-- 🔭 I’m currently working on **React-based web applications, and real-world software solutions that strengthen my frontend and full-stack development skills.**
+<h2>What teams can evaluate quickly</h2>
 
-- 🌱 I’m currently learning **Advanced React, Node.js, Express.js, REST APIs, Database Design, Computer Networking, System Administration, and Modern Software Engineering Practices.**
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Web and Software Developer · JavaScript · Next JS · React JS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>16 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>42 contributions · 22 active days</p></td>
+</tr>
+</table>
 
-- 👯 I’m looking to collaborate on **Open-source projects, frontend development projects, educational technology solutions, and innovative software products that solve real-world problems.**
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-- 🤝 I’m looking for help with **Full-stack application architecture, cloud deployment, software engineering best practices, and scaling web applications for production environments.**
+<h2>Proof at a glance</h2>
 
-- 💬 Ask me about **React, JavaScript, Tailwind CSS, Frontend Development, API Integration, Git, GitHub, Responsive Web Design, and Programming Fundamentals.**
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>16</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>42</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-- 📫 How to reach me **makalemnega777@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/makbel-alemayehu-34a53440a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/makbel-alemayehu-34a53440a/" height="30" width="40" /></a>
-<a href="https://instagram.com/makbel.alemayehu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="makbel.alemayehu" height="30" width="40" /></a>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=makalemnega&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127393984%3Fu%3Dcda6cb76a0f75bf38939dad96531f9dc83c45dc8%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=makalemnega&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127393984%3Fu%3Dcda6cb76a0f75bf38939dad96531f9dc83c45dc8%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Makbel Alemayehu GitHub proof metrics" />
+</picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<h2>Selected work</h2>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/makalemnega"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="makalemnega" /></a><a href="https://ko-fi.com/makalemnega"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="makalemnega" /></a></p><br><br>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=makalemnega&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127393984%3Fu%3Dcda6cb76a0f75bf38939dad96531f9dc83c45dc8%26v%3D4&repos=makalemnega%2FMakAlemNega%2Cmakalemnega%2FParking-Spot-Identifier%2Cmakalemnega%2FPortifolio%2Cmakalemnega%2Fvowslink&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=makalemnega&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127393984%3Fu%3Dcda6cb76a0f75bf38939dad96531f9dc83c45dc8%26v%3D4&repos=makalemnega%2FMakAlemNega%2Cmakalemnega%2FParking-Spot-Identifier%2Cmakalemnega%2FPortifolio%2Cmakalemnega%2Fvowslink&v=recruiter-projects-1&mode=dark" width="100%" alt="Makbel Alemayehu selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/MakAlemNega/MakAlemNega">MakAlemNega</a></h3>
+<p>Personal Repository</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/MakAlemNega/MakAlemNega">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=makalemnega&show_icons=true&locale=en&layout=compact" alt="makalemnega" /></p>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/MakAlemNega/Parking-Spot-Identifier">Parking-Spot-Identifier</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/MakAlemNega/Portifolio">Portifolio</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/MakAlemNega/vowslink">vowslink</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=makalemnega&show_icons=true&locale=en" alt="makalemnega" /></p>
+<h2>Technical toolkit</h2>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=makalemnega&" alt="makalemnega" /></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=makalemnega&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127393984%3Fu%3Dcda6cb76a0f75bf38939dad96531f9dc83c45dc8%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=makalemnega&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127393984%3Fu%3Dcda6cb76a0f75bf38939dad96531f9dc83c45dc8%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Makbel Alemayehu technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>56% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>22% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>14% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=makalemnega&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127393984%3Fu%3Dcda6cb76a0f75bf38939dad96531f9dc83c45dc8%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=makalemnega&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F127393984%3Fu%3Dcda6cb76a0f75bf38939dad96531f9dc83c45dc8%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Makbel Alemayehu contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/makalemnega">GitHub</a><br /><a href="https://x.com/MakAlemNega">X</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Makbel Alemayehu · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
