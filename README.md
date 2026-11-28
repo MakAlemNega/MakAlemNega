@@ -9,7 +9,7 @@
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
-<p><a href="https://github.com/makalemnega">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/MakAlemNega">X</a></p>
+<p><a href="https://github.com/makalemnega">GitHub</a> &nbsp;·&nbsp; <a href="https://makbeldevportifolio.netlify.app/">Website</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/127393984?u=cda6cb76a0f75bf38939dad96531f9dc83c45dc8&amp;v=4" width="180" alt="Makbel Alemayehu GitHub avatar" />
